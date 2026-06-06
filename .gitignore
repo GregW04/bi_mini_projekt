@@ -4,7 +4,7 @@
 data/listings-*.csv
 data/reviews-*.csv
 data/calendar*.csv
-data/neighbourhoods.csv
+data/neighbourhoods*.csv
 
 # ── Python ────────────────────────────────────────────────────
 __pycache__/

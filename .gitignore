@@ -44,4 +44,4 @@ Thumbs.db
 *.code-workspace
 
 # test files
-transformation/models/marts/
+transformation/models/marts

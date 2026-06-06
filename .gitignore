@@ -34,6 +34,9 @@ transformation/target/
 transformation/dbt_packages/
 transformation/logs/
 
+# ── dbt mart models (local / not shared via repo) ─────────────
+transformation/models/marts/
+
 # ── OS / editor junk ──────────────────────────────────────────
 .DS_Store
 Thumbs.db
@@ -42,6 +45,3 @@ Thumbs.db
 .idea/
 .vscode/
 *.code-workspace
-
-# test files
-transformation/models/marts

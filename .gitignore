@@ -1,0 +1,47 @@
+# ── Data files ────────────────────────────────────────────────
+# Large CSV snapshots are NOT committed; collaborators download them
+# separately (see README — Data section).
+data/listings-*.csv
+data/reviews-*.csv
+data/calendar*.csv
+data/neighbourhoods.csv
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ───────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Credentials / secrets ─────────────────────────────────────
+.env
+# secrets.toml contains only commented-out placeholders — safe to commit.
+# If you ever un-comment real credentials, add it here:
+# extraction/.dlt/secrets.toml
+
+# ── dbt build artefacts ───────────────────────────────────────
+transformation/target/
+transformation/dbt_packages/
+transformation/logs/
+
+# ── OS / editor junk ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# test files
+transformation/models/marts/

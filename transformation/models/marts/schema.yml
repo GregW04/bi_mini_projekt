@@ -1,0 +1,126 @@
+version: 2
+
+models:
+  - name: dim_date
+    columns:
+      - name: date_id
+        tests:
+          - unique
+          - not_null
+      - name: season
+        tests:
+          - accepted_values:
+              values: ['Winter', 'Spring', 'Summer', 'Autumn']
+
+  - name: dim_host
+    columns:
+      - name: host_id
+        tests:
+          - unique
+          - not_null
+      - name: host_type
+        tests:
+          - accepted_values:
+              values: ['single-listing', 'multi-listing', 'mega-portfolio']
+
+  - name: dim_listing
+    columns:
+      - name: listing_id
+        tests:
+          - unique
+          - not_null
+      - name: stay_category
+        tests:
+          - accepted_values:
+              values: ['1-2', '3-6', '7', '14+']
+      - name: bedroom_category
+        tests:
+          - accepted_values:
+              values: ['Studio', '1', '2', '3', '4+']
+
+  - name: dim_localization
+    columns:
+      - name: localization_id
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_reviewer
+    columns:
+      - name: reviewer_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fact_listing_snapshot
+    columns:
+      - name: listing_id
+        tests:
+          - not_null
+      - name: scrape_id
+        tests:
+          - not_null
+      - name: date_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_id
+      - name: host_id
+        tests:
+          - relationships:
+              to: ref('dim_host')
+              field: host_id
+      - name: localization_id
+        tests:
+          - relationships:
+              to: ref('dim_localization')
+              field: localization_id
+      - name: price_category
+        tests:
+          - accepted_values:
+              values: ['LOW', 'MEDIUM', 'HIGH', 'PREMIUM']
+
+  - name: fact_reviews
+    columns:
+      - name: review_id
+        tests:
+          - unique
+          - not_null
+      - name: date_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_id
+      - name: listing_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_listing')
+              field: listing_id
+      - name: reviewer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_reviewer')
+              field: reviewer_id
+      - name: sentiment
+        tests:
+          - accepted_values:
+              values: [0, 1]
+              quote: false
+              config:
+                where: "sentiment is not null"
+
+  - name: fact_calendar
+    columns:
+      - name: listing_id
+        tests:
+          - not_null
+      - name: date_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_id

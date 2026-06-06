@@ -1,0 +1,15 @@
+mini_projekt_sqlserver:
+  target: dev
+  outputs:
+    dev:
+      type: sqlserver
+      driver: "ODBC Driver 18 for SQL Server"
+      server: "HOST"        # replace with your SQL Server host
+      port: 1433
+      database: "AIRBNB_BI" # replace with your target database
+      schema: "Staging"
+      user: "USER"          # replace with your username
+      password: "PASSWORD" # replace with your password
+      encrypt: false
+      trust_cert: true
+      threads: 4

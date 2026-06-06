@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: extract
+    database: AIRBNB_BI
+    schema: Extract
+    tables:
+      - name: Listings
+      - name: Reviews
+      - name: Calendar
+      - name: Neighbourhoods

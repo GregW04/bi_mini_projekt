@@ -4,6 +4,10 @@ config-version: 2
 
 profile: "mini_projekt_sqlserver"
 
+dispatch:
+  - macro_namespace: dbt_utils
+    search_order: ["mini_projekt_transformation", "dbt_utils"]
+
 model-paths: ["models"]
 analysis-paths: ["analysis"]
 test-paths: ["tests"]
@@ -23,4 +27,5 @@ models:
       +materialized: view
     marts:
       +schema: Staging
-      +materialized: table
+      +materialized: incremental
+      +on_schema_change: append_new_columns

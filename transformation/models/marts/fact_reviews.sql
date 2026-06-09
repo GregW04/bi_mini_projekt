@@ -13,7 +13,7 @@ SELECT
     reviewer_id,
     YEAR(review_date) * 10000 + MONTH(review_date) * 100 + DAY(review_date) AS date_key,
     sentiment,
-    LEN(comments) AS comment_length
+    LEN(comments_english) AS comment_length
 FROM {{ ref('stg_reviews') }}
 {% if is_incremental() %}
 WHERE YEAR(review_date) * 10000 + MONTH(review_date) * 100 + DAY(review_date) >= (

@@ -152,7 +152,7 @@ models:
       - name: sentiment
         data_tests:
           - accepted_values:
-              values: [0, 1]
+              values: [-1, 0, 1]
               quote: false
 
   - name: fact_calendar

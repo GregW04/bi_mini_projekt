@@ -1,0 +1,439 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="7b6fc591-1402-4196-9fa7-72f0e6bbd8b2" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Listing</ID>
+  <Name>Dim Listing</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-6846" scrolltop="-10557" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="13679" y="25665" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01ee0000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_listing" left="3486" top="5080" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3545" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000d90d000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Staging_dim_listing" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-6846</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-10557</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>3486</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>5080</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="145">
+            <Shape Id="Listing Id" Expanded="false">
+              <Attributes>
+                <Attribute Id="Listing Id" />
+                <Attribute Id="Accommodates" />
+                <Attribute Id="Bathrooms" />
+                <Attribute Id="Bedroom Category" />
+                <Attribute Id="Bedrooms" />
+                <Attribute Id="Beds" />
+                <Attribute Id="Instant Bookable" />
+                <Attribute Id="License" />
+                <Attribute Id="Listing Name" />
+                <Attribute Id="Localization Key" />
+                <Attribute Id="Maximum Nights" />
+                <Attribute Id="Minimum Nights" />
+                <Attribute Id="Property Type" />
+                <Attribute Id="Stay Category" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="Room Type" Expanded="false">
+              <Attributes>
+                <Attribute Id="Room Type" />
+              </Attributes>
+              <Position x="206" y="20" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="fa73b2c9-3877-41ec-b4f1-b555b0ba7b49">
+    <DataSourceViewID>Grupa-e-sql-server</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="d768cf44-9552-44ca-a35f-b975a3c58ed2">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="a1d82366-ca3a-4c08-a7db-796109925bc2">
+      <ID>Listing Id</ID>
+      <Name>Listing Id</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6a7798df-d2b9-47c5-9e99-0ff787f8fd8f">
+          <DataType>BigInt</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5df25c85-0ea2-4695-8318-717cd5e2e3be">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>listing_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="a1e51788-f30d-4a65-a712-346216bf53d3">
+          <AttributeID>Listing Name</AttributeID>
+          <Name>Listing Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ff8a5224-8b30-4ad0-8fe6-26c9c3f52c6c">
+          <AttributeID>Property Type</AttributeID>
+          <Name>Property Type</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="4cf8ba8f-ac12-429e-a555-b46bc2891e4a">
+          <AttributeID>Room Type</AttributeID>
+          <Name>Room Type</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="47df6bab-0043-4840-a6d3-194ac90a30de">
+          <AttributeID>Accommodates</AttributeID>
+          <Name>Accommodates</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="869fd2e0-a99c-478e-a2f8-860e5e20a293">
+          <AttributeID>Bathrooms</AttributeID>
+          <Name>Bathrooms</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="1a3605cf-8941-4707-9e47-c3f17037abdb">
+          <AttributeID>Bedrooms</AttributeID>
+          <Name>Bedrooms</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e389e748-dd6a-4810-998e-05ddd399b6d9">
+          <AttributeID>Beds</AttributeID>
+          <Name>Beds</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d9106c74-b6a6-486d-957b-e2b953430f24">
+          <AttributeID>Minimum Nights</AttributeID>
+          <Name>Minimum Nights</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="090c09f8-9197-43df-8276-cc786c8216c0">
+          <AttributeID>Maximum Nights</AttributeID>
+          <Name>Maximum Nights</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="182dde0f-ba98-4ffd-b3b5-5279cd6eb474">
+          <AttributeID>Instant Bookable</AttributeID>
+          <Name>Instant Bookable</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9fcb2d47-27d3-4886-a8b7-3cbf5a78e8b3">
+          <AttributeID>License</AttributeID>
+          <Name>License</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a61331a2-4e9b-4007-acce-c418eb3d3997">
+          <AttributeID>Stay Category</AttributeID>
+          <Name>Stay Category</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="dd5ac757-7c97-4f29-8259-74b36f362b04">
+          <AttributeID>Bedroom Category</AttributeID>
+          <Name>Bedroom Category</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="6c7a3dff-a622-496b-8e6e-675d51428beb">
+          <AttributeID>Localization Key</AttributeID>
+          <Name>Localization Key</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0833d8d6-136a-4588-9e5b-e54852a12037">
+      <ID>Listing Name</ID>
+      <Name>Listing Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e6ccb8b8-91c1-4b63-a490-2f1becf46b37">
+          <DataType>WChar</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c698a861-1553-4e85-8bb5-4aeeac658a54">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>listing_name</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3e3af62e-05c3-48f7-934f-c1e5420be4ef">
+      <ID>Property Type</ID>
+      <Name>Property Type</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="cdd43e27-916d-4bce-8f60-70574975c574">
+          <DataType>WChar</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ed5ca85d-bd89-432b-8dc0-80e2fa5b2502">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>property_type</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3172239e-dac1-4d4a-9464-d56fd999ad30">
+      <ID>Room Type</ID>
+      <Name>Room Type</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="4952831e-df29-40e8-b76a-b5c806d861ae">
+          <DataType>WChar</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="09780666-e1f1-4c63-9a6d-e0ae230f1d4a">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>room_type</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b4e418bf-5467-46b8-8b79-9d500d7207fd">
+      <ID>Accommodates</ID>
+      <Name>Accommodates</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="dd288fb5-3e0d-43b9-97c2-e1d9b5db97ff">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="126ed37d-db83-48be-aaf0-26ff6df86b5a">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>accommodates</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9b187bf7-e6da-4657-8c2f-aadc3ff9eaca">
+      <ID>Bathrooms</ID>
+      <Name>Bathrooms</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fb3eb998-6965-483b-ace6-2885d83c82ad">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bd9459f5-9cd1-4515-b6ce-8c13518d709e">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>bathrooms</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="13199ddd-825a-4f13-9c83-3817bff2f834">
+      <ID>Bedrooms</ID>
+      <Name>Bedrooms</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3cf6d4b6-213b-4c71-8a9d-4075b2b79e48">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5c725c15-50b2-4c63-a315-dde581a8fe4a">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>bedrooms</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="60d22e62-143e-406b-bb93-1920295ff733">
+      <ID>Beds</ID>
+      <Name>Beds</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9fe34998-66ac-4751-b6a6-e271a2057ba9">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="17e6cc56-4859-4a58-bc32-4340a46d7da0">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>beds</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6abcc7ad-51d8-4751-8f70-2de6ec114cae">
+      <ID>Minimum Nights</ID>
+      <Name>Minimum Nights</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2ab02a7e-fe7f-4bde-838e-8df192cbb427">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b8b3252f-39b0-4e8b-b197-eef6376b18ff">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>minimum_nights</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5c554de1-2612-4a0c-b9a3-cd45a565321f">
+      <ID>Maximum Nights</ID>
+      <Name>Maximum Nights</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ebc81831-8052-4233-8e61-70e5d14289e4">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="fb1a7609-87e0-41d4-b370-5134b6062920">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>maximum_nights</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3fbfbba6-be57-45ee-a1d1-51d775da2a94">
+      <ID>Instant Bookable</ID>
+      <Name>Instant Bookable</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a4720cf0-e7c5-4cac-9f7f-cdfd45cd3a48">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f1d7baa9-f655-420f-8397-f0dbd14fe311">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>instant_bookable</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="1ff862fa-3f07-4833-9449-0c501625a738">
+      <ID>License</ID>
+      <Name>License</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="990cd639-0463-4bfa-8ae6-9119a0012d51">
+          <DataType>WChar</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b3847bc1-e093-4d4c-bd59-0a25807f5fc3">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>license</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="35eb79c6-806b-4791-a3cb-c0be4591c933">
+      <ID>Stay Category</ID>
+      <Name>Stay Category</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ae6efca7-76f2-4e28-a9dd-d4973ed44cdf">
+          <DataType>WChar</DataType>
+          <DataSize>3</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a1ed3c15-84d5-4b58-8562-4ac107751c2a">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>stay_category</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3c453624-3c74-4950-8620-3043beba8b07">
+      <ID>Bedroom Category</ID>
+      <Name>Bedroom Category</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="29fde6d6-e4e9-4624-bbaa-5704bc4beadf">
+          <DataType>WChar</DataType>
+          <DataSize>6</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f3c21d27-e663-4e7a-87e7-b06356ef73ad">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>bedroom_category</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="957af93f-c269-4f03-8666-d6ca08121c53">
+      <ID>Localization Key</ID>
+      <Name>Localization Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fb2e250e-6aea-4291-a331-69cdfd530376">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0e51e2a4-3e72-47e9-96c1-d252d613b2e3">
+            <TableID>Staging_dim_listing</TableID>
+            <ColumnID>localization_key</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="5640b289-658e-4efd-b4f8-b93fbce754a2">
+      <ID>Hierarchy</ID>
+      <Name>Hierarchy</Name>
+      <Levels>
+        <Level dwd:design-time-name="09a3be31-2322-40f2-a9f3-197c0a2bf80e">
+          <ID>Room Type</ID>
+          <Name>Room Type</Name>
+          <SourceAttributeID>Room Type</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="19597786-579c-4d14-bb3e-390f613b52c3">
+          <ID>Listing Id</ID>
+          <Name>Listing Id</Name>
+          <SourceAttributeID>Listing Id</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

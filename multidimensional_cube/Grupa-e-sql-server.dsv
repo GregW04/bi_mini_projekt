@@ -1,0 +1,574 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="d6df524c-a262-4e1a-b379-29e6ae210535" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Grupa-e-sql-server</ID>
+  <Name>Grupa-e-sql-server</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:NameMatchingCriteria</Name>
+      <Value>1</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout>
+              <dds>
+                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="18" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1143" scrolltop="-12038" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="53049" y="27437" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                  <font>
+                    <ddsxmlobjectstreamwrapper binary="01ee0000900144420100065461686f6d61" />
+                  </font>
+                  <mouseicon>
+                    <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+                  </mouseicon>
+                </diagram>
+                <layoutmanager>
+                  <ddsxmlobj />
+                </layoutmanager>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_date" left="10522" top="10054" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="Staging_dim_date" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_host" left="28493" top="9366" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="4286" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000be10000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="Staging_dim_host" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_listing" left="17757" top="-6852" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3545" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000d90d000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="Staging_dim_listing" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_localization" left="30619" top="-1773" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3969" height="2302" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000810f0000fe080000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="Staging_dim_localization" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_reviewer" left="12589" top="-7038" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3122" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000320c000057070000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="Staging_dim_reviewer" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_calendar" left="9967" top="1165" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3254" height="4842" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b60c0000ea120000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="Staging_fact_calendar" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_listing_snapshot" left="16787" top="4841" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="4815" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000cf12000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="Staging_fact_listing_snapshot" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_reviews" left="2024" top="-2672" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3281" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000d10c0000f40d0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="Staging_fact_reviews" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="18894" top="9541" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="9899" height="4925" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[fact_listing_snapshot-dim_host]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="7" sourceattachpoint="30" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="28493" y="14066" />
+                    <point x="19194" y="14066" />
+                    <point x="19194" y="9841" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="21302" top="-471" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="9617" height="5912" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[fact_listing_snapshot-dim_localization]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="7" sourceattachpoint="18" destattachpoint="19" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="30619" y="-72" />
+                    <point x="22437" y="-72" />
+                    <point x="22437" y="5141" />
+                    <point x="21602" y="5141" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="18344" top="-2351" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="1585" height="7492" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[fact_listing_snapshot-dim_listing]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="7" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="19529" y="-1852" />
+                    <point x="19529" y="1640" />
+                    <point x="18644" y="1640" />
+                    <point x="18644" y="4841" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="13222" top="9241" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="3865" height="1513" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[fact_listing_snapshot-dim_date]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="7" sourceattachpoint="11" destattachpoint="34" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="13522" y="10354" />
+                    <point x="15167" y="10354" />
+                    <point x="15167" y="9541" />
+                    <point x="16787" y="9541" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5005" top="-5948" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="7884" height="3712" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[fact_reviews-dim_reviewer]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="8" sourceattachpoint="14" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="12589" y="-5549" />
+                    <point x="11831" y="-5549" />
+                    <point x="11831" y="-2536" />
+                    <point x="5305" y="-2536" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="12921" top="-2551" logicalid="14" controlid="14" masterid="0" hint1="0" hint2="0" width="5136" height="4237" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[fact_calendar-dim_listing]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="6" sourceattachpoint="30" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="17757" y="-2152" />
+                    <point x="16058" y="-2152" />
+                    <point x="16058" y="1386" />
+                    <point x="13221" y="1386" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="10523" top="5707" logicalid="15" controlid="15" masterid="0" hint1="0" hint2="0" width="1371" height="4847" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[fact_calendar-dim_date]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="6" sourceattachpoint="0" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="10922" y="10054" />
+                    <point x="10922" y="7793" />
+                    <point x="11594" y="7793" />
+                    <point x="11594" y="6007" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5005" top="-4751" logicalid="16" controlid="16" masterid="0" hint1="0" hint2="0" width="13052" height="3065" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[fact_reviews-dim_listing]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="8" sourceattachpoint="22" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="17757" y="-4352" />
+                    <point x="14415" y="-4352" />
+                    <point x="14415" y="-1986" />
+                    <point x="5305" y="-1986" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4464" top="600" logicalid="17" controlid="17" masterid="0" hint1="0" hint2="0" width="6358" height="10154" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[fact_reviews-dim_date]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="8" sourceattachpoint="10" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="10522" y="10354" />
+                    <point x="8668" y="10354" />
+                    <point x="8668" y="8705" />
+                    <point x="4764" y="8705" />
+                    <point x="4764" y="900" />
+                  </connector>
+                </ddscontrol>
+              </dds>
+</DiagramLayout>
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>-1143</DiagramViewPortLeft>
+            <DiagramViewPortTop>-12038</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Grupa-e-sql-server</DataSourceID>
+  <Schema>
+    <xs:schema id="Grupa-e-sql-server" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Grupa-e-sql-server" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="a4954b74-b86e-4cb3-87d8-f8d3abe4b9f1">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="Staging_dim_date" msprop:design-time-name="098ddb07-abb9-4913-8c01-bc9849398028" msprop:FriendlyName="dim_date" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_date">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="d23cb8fe-a649-4804-a060-dd8aadbf973c" type="xs:int" />
+                  <xs:element name="full_date" msprop:FriendlyName="full_date" msprop:DbColumnName="full_date" msprop:design-time-name="2300175a-32c6-4125-a87f-0e11652bdfa6" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="year" msprop:FriendlyName="year" msprop:DbColumnName="year" msprop:design-time-name="e1d1eebf-46a2-40ad-b652-14fd7a62a949" type="xs:int" minOccurs="0" />
+                  <xs:element name="quarter" msprop:FriendlyName="quarter" msprop:DbColumnName="quarter" msprop:design-time-name="0ebf8a52-9d7e-4266-a6ba-e06445bdf101" type="xs:int" minOccurs="0" />
+                  <xs:element name="month" msprop:FriendlyName="month" msprop:DbColumnName="month" msprop:design-time-name="8e6ec357-1119-4b12-8898-506ab1869788" type="xs:int" minOccurs="0" />
+                  <xs:element name="month_name" msprop:FriendlyName="month_name" msprop:DbColumnName="month_name" msprop:design-time-name="6c67a303-fa0b-485d-83e3-d804312ea95b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="day" msprop:FriendlyName="day" msprop:DbColumnName="day" msprop:design-time-name="66f906d2-9e48-42c2-ba26-a90cb7613f7d" type="xs:int" minOccurs="0" />
+                  <xs:element name="day_of_week" msprop:FriendlyName="day_of_week" msprop:DbColumnName="day_of_week" msprop:design-time-name="8ca44f28-48e5-4efc-87f9-3d97a5c969a9" type="xs:int" minOccurs="0" />
+                  <xs:element name="day_name" msprop:FriendlyName="day_name" msprop:DbColumnName="day_name" msprop:design-time-name="7d17ef85-99c9-4dfb-a790-c7c4a298cbd1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="week_of_year" msprop:FriendlyName="week_of_year" msprop:DbColumnName="week_of_year" msprop:design-time-name="bd1168f7-1f1f-4a3f-9125-aad86a4d63aa" type="xs:int" minOccurs="0" />
+                  <xs:element name="is_weekend" msprop:FriendlyName="is_weekend" msprop:DbColumnName="is_weekend" msprop:design-time-name="54dfcfd0-868f-4281-98f3-5b48b857c017" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="season" msprop:FriendlyName="season" msprop:DbColumnName="season" msprop:design-time-name="a43fadbe-ae18-41fa-a3af-b06ba724c1fa">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="6" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Staging_dim_host" msprop:design-time-name="9ea9485a-e34b-4acd-81d6-078ed2bb3242" msprop:FriendlyName="dim_host" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_host">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="host_id" msprop:FriendlyName="host_id" msprop:DbColumnName="host_id" msprop:design-time-name="9a852f5c-73bc-4e5f-a4ea-0ffd1b4d439e" type="xs:long" />
+                  <xs:element name="host_name" msprop:FriendlyName="host_name" msprop:DbColumnName="host_name" msprop:design-time-name="b50171e3-32b6-4dac-8913-0d333a40abe2" type="xs:string" minOccurs="0" />
+                  <xs:element name="host_since" msprop:FriendlyName="host_since" msprop:DbColumnName="host_since" msprop:design-time-name="088110f2-79bb-4b73-9627-38eb33e4e983" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="host_is_superhost" msprop:FriendlyName="host_is_superhost" msprop:DbColumnName="host_is_superhost" msprop:design-time-name="df729361-d06f-41ef-aa97-681de1ac0917" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="host_response_time" msprop:FriendlyName="host_response_time" msprop:DbColumnName="host_response_time" msprop:design-time-name="3453c38b-2a41-4108-8705-d323c77fd6b0" type="xs:string" minOccurs="0" />
+                  <xs:element name="host_response_rate" msprop:FriendlyName="host_response_rate" msprop:DbColumnName="host_response_rate" msprop:design-time-name="9dd59de2-ffb6-4fa8-bb9c-292229cd2651" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="host_acceptance_rate" msprop:FriendlyName="host_acceptance_rate" msprop:DbColumnName="host_acceptance_rate" msprop:design-time-name="216f8dad-b676-4482-9b5c-489d7579efe5" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="host_listings_count" msprop:FriendlyName="host_listings_count" msprop:DbColumnName="host_listings_count" msprop:design-time-name="a10b469d-f709-4c74-9640-5d33a7491321" type="xs:int" minOccurs="0" />
+                  <xs:element name="host_total_listings_count" msprop:FriendlyName="host_total_listings_count" msprop:DbColumnName="host_total_listings_count" msprop:design-time-name="2d0deb61-f834-4b3c-99fa-d4c0713fcc59" type="xs:int" minOccurs="0" />
+                  <xs:element name="host_has_profile_pic" msprop:FriendlyName="host_has_profile_pic" msprop:DbColumnName="host_has_profile_pic" msprop:design-time-name="d7f9534c-ed06-44fe-8bb0-a6b9346eed51" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="host_identity_verified" msprop:FriendlyName="host_identity_verified" msprop:DbColumnName="host_identity_verified" msprop:design-time-name="0b66031b-984a-4fdd-b39a-beb9ae154eda" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="host_type" msprop:FriendlyName="host_type" msprop:DbColumnName="host_type" msprop:design-time-name="dd7c866d-ace6-4916-b999-a1236fee57b0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="14" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Staging_dim_listing" msprop:design-time-name="5ae3dd9d-a661-4456-884e-7d7ca1c6155f" msprop:FriendlyName="dim_listing" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_listing">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="listing_id" msprop:FriendlyName="listing_id" msprop:DbColumnName="listing_id" msprop:design-time-name="fb084427-79d3-459f-840e-cf2645dbde31" type="xs:long" />
+                  <xs:element name="listing_name" msprop:FriendlyName="listing_name" msprop:DbColumnName="listing_name" msprop:design-time-name="e4df4cc3-2d3d-4f6a-b851-b47fa5631473" type="xs:string" minOccurs="0" />
+                  <xs:element name="property_type" msprop:FriendlyName="property_type" msprop:DbColumnName="property_type" msprop:design-time-name="24708aef-e8bc-4aad-98f6-0d52e1ae573b" type="xs:string" minOccurs="0" />
+                  <xs:element name="room_type" msprop:FriendlyName="room_type" msprop:DbColumnName="room_type" msprop:design-time-name="1a0018a6-81e9-4967-9e64-18cccb1b171b" type="xs:string" minOccurs="0" />
+                  <xs:element name="accommodates" msprop:FriendlyName="accommodates" msprop:DbColumnName="accommodates" msprop:design-time-name="13bf44d9-08d1-4ce6-bf21-5d978784078b" type="xs:int" minOccurs="0" />
+                  <xs:element name="bathrooms" msprop:FriendlyName="bathrooms" msprop:DbColumnName="bathrooms" msprop:design-time-name="5e4a67dc-22ac-4869-92d7-415e6c4b6b1a" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="bedrooms" msprop:FriendlyName="bedrooms" msprop:DbColumnName="bedrooms" msprop:design-time-name="02ab00a7-99b6-42c5-88ab-d455bb297ffd" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="beds" msprop:FriendlyName="beds" msprop:DbColumnName="beds" msprop:design-time-name="e63c9662-716a-4f02-b0f5-7fe39d329fde" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="minimum_nights" msprop:FriendlyName="minimum_nights" msprop:DbColumnName="minimum_nights" msprop:design-time-name="ee8630ed-9077-4d52-9acb-0a960ea6646e" type="xs:int" minOccurs="0" />
+                  <xs:element name="maximum_nights" msprop:FriendlyName="maximum_nights" msprop:DbColumnName="maximum_nights" msprop:design-time-name="5fc09882-bff0-4e77-9e53-500df40a836a" type="xs:int" minOccurs="0" />
+                  <xs:element name="instant_bookable" msprop:FriendlyName="instant_bookable" msprop:DbColumnName="instant_bookable" msprop:design-time-name="9ab032c2-20fa-4ed9-aaf8-3a2fcb754743" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="license" msprop:FriendlyName="license" msprop:DbColumnName="license" msprop:design-time-name="3ae434e6-09bd-4d2a-a32d-03fc13c02614" type="xs:string" minOccurs="0" />
+                  <xs:element name="stay_category" msprop:FriendlyName="stay_category" msprop:DbColumnName="stay_category" msprop:design-time-name="5cbb6981-f5a0-4b35-bcc7-843302413c72">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="bedroom_category" msprop:FriendlyName="bedroom_category" msprop:DbColumnName="bedroom_category" msprop:design-time-name="1a21dd21-7c9e-425d-bc92-aba55715f817">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="6" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="localization_key" msprop:FriendlyName="localization_key" msprop:DbColumnName="localization_key" msprop:design-time-name="41c6ffbe-9bb3-460a-9313-69023cbc0326" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Staging_dim_localization" msprop:design-time-name="11a4ca28-cdb0-4a12-9c1d-fc4abc5a3e17" msprop:FriendlyName="dim_localization" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_localization">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="localization_key" msprop:FriendlyName="localization_key" msprop:DbColumnName="localization_key" msprop:design-time-name="adb3c308-9720-46ba-b876-020db691b5b3">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="neighbourhood_group" msprop:FriendlyName="neighbourhood_group" msprop:DbColumnName="neighbourhood_group" msprop:design-time-name="454ebea7-7e14-4f3f-8207-cb17f674427b" type="xs:string" minOccurs="0" />
+                  <xs:element name="neighbourhood" msprop:FriendlyName="neighbourhood" msprop:DbColumnName="neighbourhood" msprop:design-time-name="128a178d-a15e-4bb1-b48d-b28e8be09f4f" type="xs:string" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Staging_dim_reviewer" msprop:design-time-name="cd8092b4-b23a-4ea3-8081-9641ddea4e8f" msprop:FriendlyName="dim_reviewer" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_reviewer">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="reviewer_id" msprop:FriendlyName="reviewer_id" msprop:DbColumnName="reviewer_id" msprop:design-time-name="8af23825-6e18-4b8a-8c8c-5456674d34f3" type="xs:long" />
+                  <xs:element name="reviewer_name" msprop:FriendlyName="reviewer_name" msprop:DbColumnName="reviewer_name" msprop:design-time-name="51c1d563-3aca-4845-94f9-180561ec5fd2" type="xs:string" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Staging_fact_calendar" msprop:design-time-name="27b60048-0d47-4f13-9568-6a557dc22044" msprop:FriendlyName="fact_calendar" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="fact_calendar">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="calendar_key" msprop:FriendlyName="calendar_key" msprop:DbColumnName="calendar_key" msprop:design-time-name="1c8b493e-e9fc-4e2d-aa3f-538f74a81a3f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="listing_id" msprop:FriendlyName="listing_id" msprop:DbColumnName="listing_id" msprop:design-time-name="3ad2f8c5-eea9-4250-92bc-9d3e4f4e97bb" type="xs:long" minOccurs="0" />
+                  <xs:element name="calendar_date" msprop:FriendlyName="calendar_date" msprop:DbColumnName="calendar_date" msprop:design-time-name="0a6fa34c-bce7-43dc-9838-2fe4205778d6" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="e29c0f34-538c-4b85-81a4-217e16860df3" type="xs:int" minOccurs="0" />
+                  <xs:element name="available" msprop:FriendlyName="available" msprop:DbColumnName="available" msprop:design-time-name="3d7186ef-ebe0-481d-8e0e-49873fb21626" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="price" msprop:FriendlyName="price" msprop:DbColumnName="price" msprop:design-time-name="6de56e4b-4cf4-43f4-a4fe-d9157a8dfb75" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="adjusted_price" msprop:FriendlyName="adjusted_price" msprop:DbColumnName="adjusted_price" msprop:design-time-name="e14a9152-dad9-44dc-8e5c-23f51ba3d784" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="minimum_nights" msprop:FriendlyName="minimum_nights" msprop:DbColumnName="minimum_nights" msprop:design-time-name="eb6450d8-7fe5-49b3-87ce-f27053e32958" type="xs:int" minOccurs="0" />
+                  <xs:element name="maximum_nights" msprop:FriendlyName="maximum_nights" msprop:DbColumnName="maximum_nights" msprop:design-time-name="96ba0daf-8737-4564-b07a-d5f2ad5ebd51" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Staging_fact_listing_snapshot" msprop:design-time-name="6d7d7857-8cd5-44e5-ba28-cfde01f4dced" msprop:FriendlyName="fact_listing_snapshot" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="fact_listing_snapshot">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="snapshot_key" msprop:FriendlyName="snapshot_key" msprop:DbColumnName="snapshot_key" msprop:design-time-name="f4bf584c-feb3-4023-975b-d19870752659">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="listing_id" msprop:FriendlyName="listing_id" msprop:DbColumnName="listing_id" msprop:design-time-name="f144529f-2a32-4889-9bd3-96e65d0b003c" type="xs:long" minOccurs="0" />
+                  <xs:element name="scrape_id" msprop:FriendlyName="scrape_id" msprop:DbColumnName="scrape_id" msprop:design-time-name="8a7fe5ee-1346-47e0-b7a0-5315e96682bb" type="xs:long" minOccurs="0" />
+                  <xs:element name="host_id" msprop:FriendlyName="host_id" msprop:DbColumnName="host_id" msprop:design-time-name="bdba0c58-d90b-4a86-b793-87ed96a0b116" type="xs:long" minOccurs="0" />
+                  <xs:element name="localization_key" msprop:FriendlyName="localization_key" msprop:DbColumnName="localization_key" msprop:design-time-name="6eeac1c8-eb69-43ce-8b8e-38fc311cc8ba" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="b37682e3-bf5e-4d2b-be36-e1dcd504a5bf" type="xs:int" minOccurs="0" />
+                  <xs:element name="price" msprop:FriendlyName="price" msprop:DbColumnName="price" msprop:design-time-name="75fc1680-cbe1-49de-b13b-5ebb6546d682" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="availability_365" msprop:FriendlyName="availability_365" msprop:DbColumnName="availability_365" msprop:design-time-name="e6caad2e-2949-4f35-be4b-79e7180c38ce" type="xs:int" minOccurs="0" />
+                  <xs:element name="estimated_occupancy_l365d" msprop:FriendlyName="estimated_occupancy_l365d" msprop:DbColumnName="estimated_occupancy_l365d" msprop:design-time-name="4ecc7888-8e4d-407c-824e-18197b5a8f4d" type="xs:int" minOccurs="0" />
+                  <xs:element name="estimated_revenue_l365d" msprop:FriendlyName="estimated_revenue_l365d" msprop:DbColumnName="estimated_revenue_l365d" msprop:design-time-name="8a035be1-7009-4844-92a0-609ba3af8851" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="number_of_reviews" msprop:FriendlyName="number_of_reviews" msprop:DbColumnName="number_of_reviews" msprop:design-time-name="e13f7ef9-5d15-4a50-9f31-158a68c0e8c6" type="xs:int" minOccurs="0" />
+                  <xs:element name="number_of_reviews_ltm" msprop:FriendlyName="number_of_reviews_ltm" msprop:DbColumnName="number_of_reviews_ltm" msprop:design-time-name="e3267f3b-1602-45f0-b8ae-7b5e3707299e" type="xs:int" minOccurs="0" />
+                  <xs:element name="reviews_per_month" msprop:FriendlyName="reviews_per_month" msprop:DbColumnName="reviews_per_month" msprop:design-time-name="292e3d49-b566-4ecd-8795-a884278cd5e4" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="review_scores_rating" msprop:FriendlyName="review_scores_rating" msprop:DbColumnName="review_scores_rating" msprop:design-time-name="e844394b-e2aa-461f-ac94-587fba72a189" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="review_scores_cleanliness" msprop:FriendlyName="review_scores_cleanliness" msprop:DbColumnName="review_scores_cleanliness" msprop:design-time-name="57606dac-1bff-4617-bf9a-2b54b56e574f" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="review_scores_location" msprop:FriendlyName="review_scores_location" msprop:DbColumnName="review_scores_location" msprop:design-time-name="8144f321-a5e4-4beb-a1f6-aaf413cf7f1c" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="price_category" msprop:FriendlyName="price_category" msprop:DbColumnName="price_category" msprop:design-time-name="254d23d4-aeda-4923-a0dd-68403a7251f4">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="7" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="revenue_per_guest" msprop:FriendlyName="revenue_per_guest" msprop:DbColumnName="revenue_per_guest" msprop:design-time-name="ecdf204c-2c4e-44d1-8a58-1e8f4ca19312" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Staging_fact_reviews" msprop:design-time-name="621e2acf-85f9-4b49-afc9-ee8769b25785" msprop:FriendlyName="fact_reviews" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="fact_reviews">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="review_id" msprop:FriendlyName="review_id" msprop:DbColumnName="review_id" msprop:design-time-name="30834c42-2152-4c1d-9f8e-1b36c666a736" type="xs:long" minOccurs="0" />
+                  <xs:element name="listing_id" msprop:FriendlyName="listing_id" msprop:DbColumnName="listing_id" msprop:design-time-name="af3029eb-c606-470c-8bf1-1ef773576069" type="xs:long" minOccurs="0" />
+                  <xs:element name="reviewer_id" msprop:FriendlyName="reviewer_id" msprop:DbColumnName="reviewer_id" msprop:design-time-name="cffb9a67-6644-468a-b730-6953c098303c" type="xs:long" minOccurs="0" />
+                  <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="8a1d707d-f490-4a3b-b355-dbf419fb1b52" type="xs:int" minOccurs="0" />
+                  <xs:element name="sentiment" msprop:FriendlyName="sentiment" msprop:DbColumnName="sentiment" msprop:design-time-name="79b670aa-fc02-4c16-9133-a1c3a21c79ff" type="xs:short" minOccurs="0" />
+                  <xs:element name="comment_length" msprop:FriendlyName="comment_length" msprop:DbColumnName="comment_length" msprop:design-time-name="49ee790d-12e6-48db-a831-19f30f205277" type="xs:long" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Staging_dim_date" />
+          <xs:field xpath="date_key" />
+        </xs:unique>
+        <xs:unique name="Staging_dim_host_Constraint1" msdata:ConstraintName="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Staging_dim_host" />
+          <xs:field xpath="host_id" />
+        </xs:unique>
+        <xs:unique name="Staging_dim_listing_Constraint1" msdata:ConstraintName="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Staging_dim_listing" />
+          <xs:field xpath="listing_id" />
+        </xs:unique>
+        <xs:unique name="Staging_dim_localization_Constraint1" msdata:ConstraintName="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Staging_dim_localization" />
+          <xs:field xpath="localization_key" />
+        </xs:unique>
+        <xs:unique name="Staging_dim_reviewer_Constraint1" msdata:ConstraintName="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Staging_dim_reviewer" />
+          <xs:field xpath="reviewer_id" />
+        </xs:unique>
+        <xs:unique name="Staging_fact_listing_snapshot_Constraint1" msdata:ConstraintName="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Staging_fact_listing_snapshot" />
+          <xs:field xpath="snapshot_key" />
+        </xs:unique>
+      </xs:element>
+      <xs:annotation>
+        <xs:appinfo>
+          <msdata:Relationship name="fact_listing_snapshot-dim_host" msdata:parent="Staging_dim_host" msdata:child="Staging_fact_listing_snapshot" msdata:parentkey="host_id" msdata:childkey="host_id" msprop:Description="" msprop:IsLogical="True" />
+          <msdata:Relationship name="fact_listing_snapshot-dim_localization" msdata:parent="Staging_dim_localization" msdata:child="Staging_fact_listing_snapshot" msdata:parentkey="localization_key" msdata:childkey="localization_key" msprop:Description="" msprop:IsLogical="True" />
+          <msdata:Relationship name="fact_listing_snapshot-dim_listing" msdata:parent="Staging_dim_listing" msdata:child="Staging_fact_listing_snapshot" msdata:parentkey="listing_id" msdata:childkey="listing_id" msprop:Description="" msprop:IsLogical="True" />
+          <msdata:Relationship name="fact_listing_snapshot-dim_date" msdata:parent="Staging_dim_date" msdata:child="Staging_fact_listing_snapshot" msdata:parentkey="date_key" msdata:childkey="date_key" msprop:Description="" msprop:IsLogical="True" />
+          <msdata:Relationship name="fact_reviews-dim_reviewer" msdata:parent="Staging_dim_reviewer" msdata:child="Staging_fact_reviews" msdata:parentkey="reviewer_id" msdata:childkey="reviewer_id" msprop:Description="" msprop:IsLogical="True" />
+          <msdata:Relationship name="fact_calendar-dim_listing" msdata:parent="Staging_dim_listing" msdata:child="Staging_fact_calendar" msdata:parentkey="listing_id" msdata:childkey="listing_id" msprop:Description="" msprop:IsLogical="True" />
+          <msdata:Relationship name="fact_calendar-dim_date" msdata:parent="Staging_dim_date" msdata:child="Staging_fact_calendar" msdata:parentkey="date_key" msdata:childkey="date_key" msprop:Description="" msprop:IsLogical="True" />
+          <msdata:Relationship name="fact_reviews-dim_listing" msdata:parent="Staging_dim_listing" msdata:child="Staging_fact_reviews" msdata:parentkey="listing_id" msdata:childkey="listing_id" msprop:Description="" msprop:IsLogical="True" />
+          <msdata:Relationship name="fact_reviews-dim_date" msdata:parent="Staging_dim_date" msdata:child="Staging_fact_reviews" msdata:parentkey="date_key" msdata:childkey="date_key" msprop:Description="" msprop:IsLogical="True" />
+        </xs:appinfo>
+      </xs:annotation>
+    </xs:schema>
+    <Grupa-e-sql-server xmlns="" />
+  </Schema>
+</DataSourceView>

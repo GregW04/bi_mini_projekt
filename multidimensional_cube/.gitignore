@@ -1,0 +1,13 @@
+## Visual Studio tymczasowe i binarne
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosln
+*.userprefs
+*.pidb
+
+## Pliki logów i skompilowane manifesty SSAS
+*_DiagnosticLog.txt
+*.asdatabase.manifest

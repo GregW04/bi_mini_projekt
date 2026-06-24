@@ -12,8 +12,8 @@ SELECT
     CAST(listing_id AS BIGINT) AS listing_id,
     CAST([date] AS DATE) AS review_date,
     CAST(reviewer_id AS BIGINT) AS reviewer_id,
-    reviewer_name,
-    comments,
-    CAST(sentiment AS TINYINT) AS sentiment
+    COALESCE(reviewer_name, 'Unknown') AS reviewer_name,
+    comments_english,
+    CAST(sentiment_index AS SMALLINT) AS sentiment
 FROM ranked
 WHERE row_num = 1

@@ -33,9 +33,7 @@ ENV/
 transformation/target/
 transformation/dbt_packages/
 transformation/logs/
-
-# ── dbt mart models (local / not shared via repo) ─────────────
-transformation/models/marts/
+transformation/.user.yml
 
 # ── OS / editor junk ──────────────────────────────────────────
 .DS_Store

@@ -1,9 +1,8 @@
 import pandas as pd
-
+import numpy as np
 from _db import DATA_DIR, TARGET_SCHEMA, get_engine
-# DATA_DIR = Path(__file__).resolve().parents[1] / "data"
 
-LISTING_FILES = ["listings-4.csv", "listings-5.csv"]
+LISTING_FILES = ["listings.csv"]
 TARGET_TABLE = "Listings"
 BOOLEAN_COLUMNS = [
     "host_is_superhost",
@@ -32,20 +31,21 @@ def parse_percent(value) -> float | None:
     return float(cleaned)
 
 
-def parse_bool(value) -> int | None:
+def parse_bool(value) -> int:
     if pd.isna(value):
-        return None
+        return 0
     normalized = str(value).strip().lower()
     if normalized in {"t", "true", "1"}:
         return 1
     if normalized in {"f", "false", "0"}:
         return 0
-    return None
+    return 0
 
 
 def load_dataframe() -> pd.DataFrame:
     frames = [pd.read_csv(DATA_DIR / name, low_memory=False) for name in LISTING_FILES]
     df = pd.concat(frames, ignore_index=True)
+    df = df.drop('host_about', axis=1)
     df.columns = [col.strip() for col in df.columns]
 
     df["price"] = df["price"].apply(parse_price)
@@ -61,7 +61,13 @@ def load_dataframe() -> pd.DataFrame:
         if col in df.columns:
             df[col] = pd.to_datetime(df[col], errors="coerce")
 
-    df = df.drop_duplicates(subset=["id", "scrape_id"], keep="first")
+    num_cols = df.select_dtypes(include=[np.number]).columns
+    for col in num_cols:
+        median_value = df[col].median()
+        if pd.isna(median_value):
+            median_value = 0
+        df[col] = df[col].fillna(median_value)
+
     return df
 
 

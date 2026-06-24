@@ -1,0 +1,190 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: Calendar spine covering the full date range present in the data.
+    columns:
+      - name: date_key
+        description: Surrogate key in YYYYMMDD format.
+        data_tests:
+          - unique
+          - not_null
+      - name: is_weekend
+        data_tests:
+          - accepted_values:
+              values: [0, 1]
+              quote: false
+      - name: season
+        data_tests:
+          - accepted_values:
+              values: ["Winter", "Spring", "Summer", "Autumn"]
+
+  - name: dim_host
+    description: One row per host, latest scrape wins.
+    columns:
+      - name: host_id
+        data_tests:
+          - unique
+          - not_null
+      - name: host_type
+        data_tests:
+          - accepted_values:
+              values: ["single-listing", "multi-listing", "mega-portfolio"]
+
+  - name: dim_listing
+    description: One row per listing, latest scrape wins.
+    columns:
+      - name: listing_id
+        data_tests:
+          - unique
+          - not_null
+      - name: localization_key
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_localization')
+              field: localization_key
+      - name: stay_category
+        data_tests:
+          - accepted_values:
+              values: ["1-2", "3-6", "7", "14+"]
+      - name: bedroom_category
+        data_tests:
+          - accepted_values:
+              values: ["Studio", "1", "2", "3", "4+"]
+
+  - name: dim_localization
+    description: One row per distinct district / neighbourhood pair.
+    columns:
+      - name: localization_key
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_reviewer
+    description: One row per reviewer, latest name wins.
+    columns:
+      - name: reviewer_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fact_listing_snapshot
+    description: Periodic snapshot fact, grain (listing_id, scrape_id).
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - listing_id
+            - scrape_id
+    columns:
+      - name: snapshot_key
+        data_tests:
+          - unique
+          - not_null
+      - name: listing_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_listing')
+              field: listing_id
+      - name: host_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_host')
+              field: host_id
+      - name: localization_key
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_localization')
+              field: localization_key
+      - name: date_key
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: price
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              min_value: 0
+      - name: estimated_revenue_l365d
+        data_tests:
+          - dbt_utils.accepted_range:
+              min_value: 0
+      - name: availability_365
+        data_tests:
+          - dbt_utils.accepted_range:
+              min_value: 0
+              max_value: 365
+      - name: price_category
+        data_tests:
+          - accepted_values:
+              values: ["LOW", "MEDIUM", "HIGH", "PREMIUM"]
+
+  - name: fact_reviews
+    description: Review fact, grain one row per review.
+    columns:
+      - name: review_id
+        data_tests:
+          - unique
+          - not_null
+      - name: listing_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_listing')
+              field: listing_id
+      - name: reviewer_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_reviewer')
+              field: reviewer_id
+      - name: date_key
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: sentiment
+        data_tests:
+          - accepted_values:
+              values: [-1, 0, 1]
+              quote: false
+
+  - name: fact_calendar
+    description: Daily availability and pricing fact, grain (listing_id, calendar_date).
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - listing_id
+            - calendar_date
+    columns:
+      - name: calendar_key
+        data_tests:
+          - unique
+          - not_null
+      - name: listing_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_listing')
+              field: listing_id
+      - name: date_key
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: available
+        data_tests:
+          - accepted_values:
+              values: [0, 1]
+              quote: false
+      - name: price
+        data_tests:
+          - dbt_utils.accepted_range:
+              min_value: 0

@@ -2,7 +2,7 @@ version: 2
 
 sources:
   - name: extract
-    database: AIRBNB_BI
+    database: grupa-e-sql-server
     schema: Extract
     tables:
       - name: Listings

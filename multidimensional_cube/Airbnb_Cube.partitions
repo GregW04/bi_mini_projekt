@@ -1,17 +1,17 @@
-﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="96dc1e1d-5805-4c13-a822-8bb483c5bc9f" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="3814dd19-b0dd-4d9d-a460-0261cfe0945e" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Airbnb_Cube</ID>
   <MeasureGroups>
     <MeasureGroup>
       <ID>Fact Calendar</ID>
       <Partitions>
-        <Partition dwd:design-time-name="6bafb396-844d-41ff-89b1-376b20780103">
+        <Partition dwd:design-time-name="03a85430-6e03-434c-9316-851590ebf330">
           <ID>Fact Calendar</ID>
           <Name>Fact Calendar</Name>
           <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
           <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
           <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
           <State>Unprocessed</State>
-          <Source xsi:type="DsvTableBinding" dwd:design-time-name="a9ee2758-5ab8-4ce2-bdf8-35de6d28180d">
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="46b3c98b-deb4-4e22-93ba-72c6c77e6ffe">
             <DataSourceViewID>Grupa-e-sql-server</DataSourceViewID>
             <TableID>Staging_fact_calendar</TableID>
           </Source>
@@ -24,14 +24,14 @@
     <MeasureGroup>
       <ID>Fact Listing Snapshot</ID>
       <Partitions>
-        <Partition dwd:design-time-name="5e77a2e8-306b-44f3-a1ed-c75281ff3bc1">
+        <Partition dwd:design-time-name="dc3da004-6e1e-4d6b-ae46-3eaabdb7fa17">
           <ID>Fact Listing Snapshot</ID>
           <Name>Fact Listing Snapshot</Name>
           <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
           <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
           <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
           <State>Unprocessed</State>
-          <Source xsi:type="DsvTableBinding" dwd:design-time-name="15f2b514-6bf6-4496-8dc9-e55b47b8e5eb">
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="ecc81745-d1d9-448e-ac3a-db55f97cb653">
             <DataSourceViewID>Grupa-e-sql-server</DataSourceViewID>
             <TableID>Staging_fact_listing_snapshot</TableID>
           </Source>
@@ -44,14 +44,14 @@
     <MeasureGroup>
       <ID>Fact Reviews</ID>
       <Partitions>
-        <Partition dwd:design-time-name="3e96158d-6430-403f-bf4b-1221466dab30">
+        <Partition dwd:design-time-name="910c1a0a-fec7-421b-acef-cc1810853b52">
           <ID>Fact Reviews</ID>
           <Name>Fact Reviews</Name>
           <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
           <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
           <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
           <State>Unprocessed</State>
-          <Source xsi:type="DsvTableBinding" dwd:design-time-name="ead77812-9e15-4732-85c2-3ba8584dcfec">
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="8b84d649-7a0b-44d1-bf80-6bf4923ca79c">
             <DataSourceViewID>Grupa-e-sql-server</DataSourceViewID>
             <TableID>Staging_fact_reviews</TableID>
           </Source>

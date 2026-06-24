@@ -1,4 +1,4 @@
-﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="d6df524c-a262-4e1a-b379-29e6ae210535" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="210593c6-070d-4403-b183-d90b6a7d2686" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Grupa-e-sql-server</ID>
   <Name>Grupa-e-sql-server</Name>
   <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -18,7 +18,6 @@
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
-      <Value></Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
@@ -32,7 +31,7 @@
             <Name>_ALL_TABLES_</Name>
             <DiagramLayout>
               <dds>
-                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="18" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1143" scrolltop="-12038" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="53049" y="27437" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="36" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-3717" scrolltop="-30" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="90" x="46778" y="25241" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                   <font>
                     <ddsxmlobjectstreamwrapper binary="01ee0000900144420100065461686f6d61" />
                   </font>
@@ -43,7 +42,7 @@
                 <layoutmanager>
                   <ddsxmlobj />
                 </layoutmanager>
-                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_date" left="10522" top="10054" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_date" left="8498" top="19022" logicalid="18" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000088130000" />
                   </control>
@@ -54,9 +53,9 @@
                   </layoutobject>
                   <shape groupshapeid="0" groupnode="0" />
                 </ddscontrol>
-                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_host" left="28493" top="9366" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="4286" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_host" left="26939" top="15630" logicalid="19" controlid="2" masterid="0" hint1="0" hint2="0" width="4286" height="8057" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
-                    <ddsxmlobjectstreaminitwrapper binary="000e0000be10000088130000" />
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000be100000791f0000" />
                   </control>
                   <layoutobject>
                     <ddsxmlobj>
@@ -65,9 +64,9 @@
                   </layoutobject>
                   <shape groupshapeid="0" groupnode="0" />
                 </ddscontrol>
-                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_listing" left="17757" top="-6852" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3545" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_listing" left="18731" top="0" logicalid="20" controlid="3" masterid="0" hint1="0" hint2="0" width="3545" height="8058" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
-                    <ddsxmlobjectstreaminitwrapper binary="000e0000d90d000088130000" />
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000d90d00007a1f0000" />
                   </control>
                   <layoutobject>
                     <ddsxmlobj>
@@ -76,7 +75,7 @@
                   </layoutobject>
                   <shape groupshapeid="0" groupnode="0" />
                 </ddscontrol>
-                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_localization" left="30619" top="-1773" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3969" height="2302" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_localization" left="28595" top="7195" logicalid="21" controlid="4" masterid="0" hint1="0" hint2="0" width="3969" height="2302" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobjectstreaminitwrapper binary="000e0000810f0000fe080000" />
                   </control>
@@ -87,7 +86,7 @@
                   </layoutobject>
                   <shape groupshapeid="0" groupnode="0" />
                 </ddscontrol>
-                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_reviewer" left="12589" top="-7038" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3122" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_reviewer" left="10565" top="1930" logicalid="22" controlid="5" masterid="0" hint1="0" hint2="0" width="3122" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobjectstreaminitwrapper binary="000e0000320c000057070000" />
                   </control>
@@ -98,7 +97,7 @@
                   </layoutobject>
                   <shape groupshapeid="0" groupnode="0" />
                 </ddscontrol>
-                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_calendar" left="9967" top="1165" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3254" height="4842" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_calendar" left="7943" top="10133" logicalid="23" controlid="6" masterid="0" hint1="0" hint2="0" width="3254" height="4842" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobjectstreaminitwrapper binary="000e0000b60c0000ea120000" />
                   </control>
@@ -109,9 +108,9 @@
                   </layoutobject>
                   <shape groupshapeid="0" groupnode="0" />
                 </ddscontrol>
-                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_listing_snapshot" left="16787" top="4841" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="4815" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_listing_snapshot" left="14704" top="14956" logicalid="24" controlid="7" masterid="0" hint1="0" hint2="0" width="4815" height="9381" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
-                    <ddsxmlobjectstreaminitwrapper binary="000e0000cf12000088130000" />
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000cf120000a5240000" />
                   </control>
                   <layoutobject>
                     <ddsxmlobj>
@@ -120,7 +119,7 @@
                   </layoutobject>
                   <shape groupshapeid="0" groupnode="0" />
                 </ddscontrol>
-                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_reviews" left="2024" top="-2672" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3281" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_reviews" left="0" top="6296" logicalid="25" controlid="8" masterid="0" hint1="0" hint2="0" width="3281" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobjectstreaminitwrapper binary="000e0000d10c0000f40d0000" />
                   </control>
@@ -131,10 +130,10 @@
                   </layoutobject>
                   <shape groupshapeid="0" groupnode="0" />
                 </ddscontrol>
-                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="18894" top="9541" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="9899" height="4925" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="19219" top="15409" logicalid="26" controlid="9" masterid="0" hint1="0" hint2="0" width="8020" height="3437" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobj>
-                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                     </ddsxmlobj>
                   </control>
                   <layoutobject>
@@ -144,16 +143,17 @@
                       <property name="VisibleAP" value="0" vartype="3" />
                     </ddsxmlobj>
                   </layoutobject>
-                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="7" sourceattachpoint="30" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                    <point x="28493" y="14066" />
-                    <point x="19194" y="14066" />
-                    <point x="19194" y="9841" />
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="7" sourceattachpoint="14" destattachpoint="31" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="26939" y="15808" />
+                    <point x="22994" y="15808" />
+                    <point x="22994" y="18546" />
+                    <point x="19519" y="18546" />
                   </connector>
                 </ddscontrol>
-                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="21302" top="-471" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="9617" height="5912" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="19219" top="8497" logicalid="27" controlid="10" masterid="0" hint1="0" hint2="0" width="9676" height="7049" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobj>
-                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                     </ddsxmlobj>
                   </control>
                   <layoutobject>
@@ -164,16 +164,16 @@
                     </ddsxmlobj>
                   </layoutobject>
                   <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="7" sourceattachpoint="18" destattachpoint="19" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                    <point x="30619" y="-72" />
-                    <point x="22437" y="-72" />
-                    <point x="22437" y="5141" />
-                    <point x="21602" y="5141" />
+                    <point x="28595" y="8896" />
+                    <point x="20413" y="8896" />
+                    <point x="20413" y="15246" />
+                    <point x="19519" y="15246" />
                   </connector>
                 </ddscontrol>
-                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="18344" top="-2351" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="1585" height="7492" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="16261" top="7559" logicalid="28" controlid="11" masterid="0" hint1="0" hint2="0" width="5192" height="7697" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobj>
-                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                     </ddsxmlobj>
                   </control>
                   <layoutobject>
@@ -183,17 +183,17 @@
                       <property name="VisibleAP" value="0" vartype="3" />
                     </ddsxmlobj>
                   </layoutobject>
-                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="7" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                    <point x="19529" y="-1852" />
-                    <point x="19529" y="1640" />
-                    <point x="18644" y="1640" />
-                    <point x="18644" y="4841" />
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="7" sourceattachpoint="9" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="21053" y="8058" />
+                    <point x="21053" y="10608" />
+                    <point x="16561" y="10608" />
+                    <point x="16561" y="14956" />
                   </connector>
                 </ddscontrol>
-                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="13222" top="9241" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="3865" height="1513" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11198" top="18246" logicalid="29" controlid="12" masterid="0" hint1="0" hint2="0" width="3806" height="1476" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobj>
-                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                     </ddsxmlobj>
                   </control>
                   <layoutobject>
@@ -203,17 +203,17 @@
                       <property name="VisibleAP" value="0" vartype="3" />
                     </ddsxmlobj>
                   </layoutobject>
-                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="7" sourceattachpoint="11" destattachpoint="34" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                    <point x="13522" y="10354" />
-                    <point x="15167" y="10354" />
-                    <point x="15167" y="9541" />
-                    <point x="16787" y="9541" />
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="7" sourceattachpoint="11" destattachpoint="30" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="11498" y="19322" />
+                    <point x="13143" y="19322" />
+                    <point x="13143" y="18546" />
+                    <point x="14704" y="18546" />
                   </connector>
                 </ddscontrol>
-                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5005" top="-5948" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="7884" height="3712" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2981" top="3020" logicalid="30" controlid="13" masterid="0" hint1="0" hint2="0" width="7884" height="3712" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobj>
-                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                     </ddsxmlobj>
                   </control>
                   <layoutobject>
@@ -224,16 +224,16 @@
                     </ddsxmlobj>
                   </layoutobject>
                   <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="8" sourceattachpoint="14" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                    <point x="12589" y="-5549" />
-                    <point x="11831" y="-5549" />
-                    <point x="11831" y="-2536" />
-                    <point x="5305" y="-2536" />
+                    <point x="10565" y="3419" />
+                    <point x="9807" y="3419" />
+                    <point x="9807" y="6432" />
+                    <point x="3281" y="6432" />
                   </connector>
                 </ddscontrol>
-                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="12921" top="-2551" logicalid="14" controlid="14" masterid="0" hint1="0" hint2="0" width="5136" height="4237" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="10897" top="1980" logicalid="31" controlid="14" masterid="0" hint1="0" hint2="0" width="8134" height="8674" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobj>
-                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                     </ddsxmlobj>
                   </control>
                   <layoutobject>
@@ -243,17 +243,17 @@
                       <property name="VisibleAP" value="0" vartype="3" />
                     </ddsxmlobj>
                   </layoutobject>
-                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="6" sourceattachpoint="30" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                    <point x="17757" y="-2152" />
-                    <point x="16058" y="-2152" />
-                    <point x="16058" y="1386" />
-                    <point x="13221" y="1386" />
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="6" sourceattachpoint="22" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="18731" y="2379" />
+                    <point x="14034" y="2379" />
+                    <point x="14034" y="10354" />
+                    <point x="11197" y="10354" />
                   </connector>
                 </ddscontrol>
-                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="10523" top="5707" logicalid="15" controlid="15" masterid="0" hint1="0" hint2="0" width="1371" height="4847" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8499" top="14675" logicalid="32" controlid="15" masterid="0" hint1="0" hint2="0" width="1371" height="4847" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobj>
-                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                     </ddsxmlobj>
                   </control>
                   <layoutobject>
@@ -264,16 +264,16 @@
                     </ddsxmlobj>
                   </layoutobject>
                   <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="6" sourceattachpoint="0" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                    <point x="10922" y="10054" />
-                    <point x="10922" y="7793" />
-                    <point x="11594" y="7793" />
-                    <point x="11594" y="6007" />
+                    <point x="8898" y="19022" />
+                    <point x="8898" y="16761" />
+                    <point x="9570" y="16761" />
+                    <point x="9570" y="14975" />
                   </connector>
                 </ddscontrol>
-                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5005" top="-4751" logicalid="16" controlid="16" masterid="0" hint1="0" hint2="0" width="13052" height="3065" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2981" top="-220" logicalid="33" controlid="16" masterid="0" hint1="0" hint2="0" width="16050" height="7502" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobj>
-                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                     </ddsxmlobj>
                   </control>
                   <layoutobject>
@@ -283,17 +283,17 @@
                       <property name="VisibleAP" value="0" vartype="3" />
                     </ddsxmlobj>
                   </layoutobject>
-                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="8" sourceattachpoint="22" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                    <point x="17757" y="-4352" />
-                    <point x="14415" y="-4352" />
-                    <point x="14415" y="-1986" />
-                    <point x="5305" y="-1986" />
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="8" sourceattachpoint="14" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="18731" y="179" />
+                    <point x="12391" y="179" />
+                    <point x="12391" y="6982" />
+                    <point x="3281" y="6982" />
                   </connector>
                 </ddscontrol>
-                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4464" top="600" logicalid="17" controlid="17" masterid="0" hint1="0" hint2="0" width="6358" height="10154" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2440" top="9568" logicalid="34" controlid="17" masterid="0" hint1="0" hint2="0" width="6358" height="10154" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                   <control>
                     <ddsxmlobj>
-                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                     </ddsxmlobj>
                   </control>
                   <layoutobject>
@@ -304,22 +304,22 @@
                     </ddsxmlobj>
                   </layoutobject>
                   <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="8" sourceattachpoint="10" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                    <point x="10522" y="10354" />
-                    <point x="8668" y="10354" />
-                    <point x="8668" y="8705" />
-                    <point x="4764" y="8705" />
-                    <point x="4764" y="900" />
+                    <point x="8498" y="19322" />
+                    <point x="6644" y="19322" />
+                    <point x="6644" y="17673" />
+                    <point x="2740" y="17673" />
+                    <point x="2740" y="9868" />
                   </connector>
                 </ddscontrol>
               </dds>
 </DiagramLayout>
             <ShowRelationshipNames>False</ShowRelationshipNames>
             <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
-            <DiagramViewPortLeft>-1143</DiagramViewPortLeft>
-            <DiagramViewPortTop>-12038</DiagramViewPortTop>
+            <DiagramViewPortLeft>-3717</DiagramViewPortLeft>
+            <DiagramViewPortTop>-30</DiagramViewPortTop>
             <DiagramBoundingLeft>0</DiagramBoundingLeft>
             <DiagramBoundingTop>0</DiagramBoundingTop>
-            <DiagramZoom>100</DiagramZoom>
+            <DiagramZoom>90</DiagramZoom>
           </Diagram>
         </Layouts>
       </Value>
@@ -331,7 +331,7 @@
       <xs:element name="Grupa-e-sql-server" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="a4954b74-b86e-4cb3-87d8-f8d3abe4b9f1">
         <xs:complexType>
           <xs:choice minOccurs="0" maxOccurs="unbounded">
-            <xs:element name="Staging_dim_date" msprop:design-time-name="098ddb07-abb9-4913-8c01-bc9849398028" msprop:FriendlyName="dim_date" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_date">
+            <xs:element name="Staging_dim_date" msprop:DbSchemaName="Staging" msprop:design-time-name="098ddb07-abb9-4913-8c01-bc9849398028" msprop:FriendlyName="dim_date" msprop:TableType="Table" msprop:DbTableName="dim_date">
               <xs:complexType>
                 <xs:sequence>
                   <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="d23cb8fe-a649-4804-a060-dd8aadbf973c" type="xs:int" />
@@ -367,20 +367,20 @@
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
-            <xs:element name="Staging_dim_host" msprop:design-time-name="9ea9485a-e34b-4acd-81d6-078ed2bb3242" msprop:FriendlyName="dim_host" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_host">
+            <xs:element name="Staging_dim_host" msprop:DbSchemaName="Staging" msprop:design-time-name="9ea9485a-e34b-4acd-81d6-078ed2bb3242" msprop:FriendlyName="dim_host" msprop:TableType="Table" msprop:DbTableName="dim_host">
               <xs:complexType>
                 <xs:sequence>
                   <xs:element name="host_id" msprop:FriendlyName="host_id" msprop:DbColumnName="host_id" msprop:design-time-name="9a852f5c-73bc-4e5f-a4ea-0ffd1b4d439e" type="xs:long" />
                   <xs:element name="host_name" msprop:FriendlyName="host_name" msprop:DbColumnName="host_name" msprop:design-time-name="b50171e3-32b6-4dac-8913-0d333a40abe2" type="xs:string" minOccurs="0" />
                   <xs:element name="host_since" msprop:FriendlyName="host_since" msprop:DbColumnName="host_since" msprop:design-time-name="088110f2-79bb-4b73-9627-38eb33e4e983" type="xs:dateTime" minOccurs="0" />
-                  <xs:element name="host_is_superhost" msprop:FriendlyName="host_is_superhost" msprop:DbColumnName="host_is_superhost" msprop:design-time-name="df729361-d06f-41ef-aa97-681de1ac0917" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="host_is_superhost" msprop:FriendlyName="host_is_superhost" msprop:DbColumnName="host_is_superhost" msprop:design-time-name="df729361-d06f-41ef-aa97-681de1ac0917" type="xs:int" minOccurs="0" />
                   <xs:element name="host_response_time" msprop:FriendlyName="host_response_time" msprop:DbColumnName="host_response_time" msprop:design-time-name="3453c38b-2a41-4108-8705-d323c77fd6b0" type="xs:string" minOccurs="0" />
                   <xs:element name="host_response_rate" msprop:FriendlyName="host_response_rate" msprop:DbColumnName="host_response_rate" msprop:design-time-name="9dd59de2-ffb6-4fa8-bb9c-292229cd2651" type="xs:decimal" minOccurs="0" />
                   <xs:element name="host_acceptance_rate" msprop:FriendlyName="host_acceptance_rate" msprop:DbColumnName="host_acceptance_rate" msprop:design-time-name="216f8dad-b676-4482-9b5c-489d7579efe5" type="xs:decimal" minOccurs="0" />
                   <xs:element name="host_listings_count" msprop:FriendlyName="host_listings_count" msprop:DbColumnName="host_listings_count" msprop:design-time-name="a10b469d-f709-4c74-9640-5d33a7491321" type="xs:int" minOccurs="0" />
                   <xs:element name="host_total_listings_count" msprop:FriendlyName="host_total_listings_count" msprop:DbColumnName="host_total_listings_count" msprop:design-time-name="2d0deb61-f834-4b3c-99fa-d4c0713fcc59" type="xs:int" minOccurs="0" />
-                  <xs:element name="host_has_profile_pic" msprop:FriendlyName="host_has_profile_pic" msprop:DbColumnName="host_has_profile_pic" msprop:design-time-name="d7f9534c-ed06-44fe-8bb0-a6b9346eed51" type="xs:boolean" minOccurs="0" />
-                  <xs:element name="host_identity_verified" msprop:FriendlyName="host_identity_verified" msprop:DbColumnName="host_identity_verified" msprop:design-time-name="0b66031b-984a-4fdd-b39a-beb9ae154eda" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="host_has_profile_pic" msprop:FriendlyName="host_has_profile_pic" msprop:DbColumnName="host_has_profile_pic" msprop:design-time-name="d7f9534c-ed06-44fe-8bb0-a6b9346eed51" type="xs:int" minOccurs="0" />
+                  <xs:element name="host_identity_verified" msprop:FriendlyName="host_identity_verified" msprop:DbColumnName="host_identity_verified" msprop:design-time-name="0b66031b-984a-4fdd-b39a-beb9ae154eda" type="xs:int" minOccurs="0" />
                   <xs:element name="host_type" msprop:FriendlyName="host_type" msprop:DbColumnName="host_type" msprop:design-time-name="dd7c866d-ace6-4916-b999-a1236fee57b0">
                     <xs:simpleType>
                       <xs:restriction base="xs:string">
@@ -391,7 +391,7 @@
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
-            <xs:element name="Staging_dim_listing" msprop:design-time-name="5ae3dd9d-a661-4456-884e-7d7ca1c6155f" msprop:FriendlyName="dim_listing" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_listing">
+            <xs:element name="Staging_dim_listing" msprop:DbSchemaName="Staging" msprop:design-time-name="5ae3dd9d-a661-4456-884e-7d7ca1c6155f" msprop:FriendlyName="dim_listing" msprop:TableType="Table" msprop:DbTableName="dim_listing">
               <xs:complexType>
                 <xs:sequence>
                   <xs:element name="listing_id" msprop:FriendlyName="listing_id" msprop:DbColumnName="listing_id" msprop:design-time-name="fb084427-79d3-459f-840e-cf2645dbde31" type="xs:long" />
@@ -427,10 +427,12 @@
                       </xs:restriction>
                     </xs:simpleType>
                   </xs:element>
+                  <xs:element name="latitude" msprop:DbColumnName="latitude" msprop:design-time-name="7644bb62-95dd-4e25-9e6b-f680f5aa91e5" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="longitude" msprop:DbColumnName="longitude" msprop:design-time-name="c0b9ff72-ced6-4de9-8bf8-7c0424a6533c" type="xs:decimal" minOccurs="0" />
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
-            <xs:element name="Staging_dim_localization" msprop:design-time-name="11a4ca28-cdb0-4a12-9c1d-fc4abc5a3e17" msprop:FriendlyName="dim_localization" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_localization">
+            <xs:element name="Staging_dim_localization" msprop:DbSchemaName="Staging" msprop:design-time-name="11a4ca28-cdb0-4a12-9c1d-fc4abc5a3e17" msprop:FriendlyName="dim_localization" msprop:TableType="Table" msprop:DbTableName="dim_localization">
               <xs:complexType>
                 <xs:sequence>
                   <xs:element name="localization_key" msprop:FriendlyName="localization_key" msprop:DbColumnName="localization_key" msprop:design-time-name="adb3c308-9720-46ba-b876-020db691b5b3">
@@ -445,7 +447,7 @@
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
-            <xs:element name="Staging_dim_reviewer" msprop:design-time-name="cd8092b4-b23a-4ea3-8081-9641ddea4e8f" msprop:FriendlyName="dim_reviewer" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="dim_reviewer">
+            <xs:element name="Staging_dim_reviewer" msprop:DbSchemaName="Staging" msprop:design-time-name="cd8092b4-b23a-4ea3-8081-9641ddea4e8f" msprop:FriendlyName="dim_reviewer" msprop:TableType="Table" msprop:DbTableName="dim_reviewer">
               <xs:complexType>
                 <xs:sequence>
                   <xs:element name="reviewer_id" msprop:FriendlyName="reviewer_id" msprop:DbColumnName="reviewer_id" msprop:design-time-name="8af23825-6e18-4b8a-8c8c-5456674d34f3" type="xs:long" />
@@ -453,10 +455,10 @@
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
-            <xs:element name="Staging_fact_calendar" msprop:design-time-name="27b60048-0d47-4f13-9568-6a557dc22044" msprop:FriendlyName="fact_calendar" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="fact_calendar">
+            <xs:element name="Staging_fact_calendar" msprop:DbSchemaName="Staging" msprop:design-time-name="27b60048-0d47-4f13-9568-6a557dc22044" msprop:FriendlyName="fact_calendar" msprop:TableType="Table" msprop:DbTableName="fact_calendar">
               <xs:complexType>
                 <xs:sequence>
-                  <xs:element name="calendar_key" msprop:FriendlyName="calendar_key" msprop:DbColumnName="calendar_key" msprop:design-time-name="1c8b493e-e9fc-4e2d-aa3f-538f74a81a3f" minOccurs="0">
+                  <xs:element name="calendar_key" msprop:FriendlyName="calendar_key" msprop:DbColumnName="calendar_key" msprop:design-time-name="1c8b493e-e9fc-4e2d-aa3f-538f74a81a3f">
                     <xs:simpleType>
                       <xs:restriction base="xs:string">
                         <xs:maxLength value="50" />
@@ -474,7 +476,7 @@
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
-            <xs:element name="Staging_fact_listing_snapshot" msprop:design-time-name="6d7d7857-8cd5-44e5-ba28-cfde01f4dced" msprop:FriendlyName="fact_listing_snapshot" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="fact_listing_snapshot">
+            <xs:element name="Staging_fact_listing_snapshot" msprop:DbSchemaName="Staging" msprop:design-time-name="6d7d7857-8cd5-44e5-ba28-cfde01f4dced" msprop:FriendlyName="fact_listing_snapshot" msprop:TableType="Table" msprop:DbTableName="fact_listing_snapshot">
               <xs:complexType>
                 <xs:sequence>
                   <xs:element name="snapshot_key" msprop:FriendlyName="snapshot_key" msprop:DbColumnName="snapshot_key" msprop:design-time-name="f4bf584c-feb3-4023-975b-d19870752659">
@@ -516,10 +518,10 @@
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
-            <xs:element name="Staging_fact_reviews" msprop:design-time-name="621e2acf-85f9-4b49-afc9-ee8769b25785" msprop:FriendlyName="fact_reviews" msprop:TableType="Table" msprop:DbSchemaName="Staging" msprop:DbTableName="fact_reviews">
+            <xs:element name="Staging_fact_reviews" msprop:DbSchemaName="Staging" msprop:design-time-name="621e2acf-85f9-4b49-afc9-ee8769b25785" msprop:FriendlyName="fact_reviews" msprop:TableType="Table" msprop:DbTableName="fact_reviews">
               <xs:complexType>
                 <xs:sequence>
-                  <xs:element name="review_id" msprop:FriendlyName="review_id" msprop:DbColumnName="review_id" msprop:design-time-name="30834c42-2152-4c1d-9f8e-1b36c666a736" type="xs:long" minOccurs="0" />
+                  <xs:element name="review_id" msprop:FriendlyName="review_id" msprop:DbColumnName="review_id" msprop:design-time-name="30834c42-2152-4c1d-9f8e-1b36c666a736" type="xs:long" />
                   <xs:element name="listing_id" msprop:FriendlyName="listing_id" msprop:DbColumnName="listing_id" msprop:design-time-name="af3029eb-c606-470c-8bf1-1ef773576069" type="xs:long" minOccurs="0" />
                   <xs:element name="reviewer_id" msprop:FriendlyName="reviewer_id" msprop:DbColumnName="reviewer_id" msprop:design-time-name="cffb9a67-6644-468a-b730-6953c098303c" type="xs:long" minOccurs="0" />
                   <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="8a1d707d-f490-4a3b-b355-dbf419fb1b52" type="xs:int" minOccurs="0" />
@@ -550,9 +552,17 @@
           <xs:selector xpath=".//Staging_dim_reviewer" />
           <xs:field xpath="reviewer_id" />
         </xs:unique>
+        <xs:unique name="Staging_fact_calendar_Constraint1" msdata:ConstraintName="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Staging_fact_calendar" />
+          <xs:field xpath="calendar_key" />
+        </xs:unique>
         <xs:unique name="Staging_fact_listing_snapshot_Constraint1" msdata:ConstraintName="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
           <xs:selector xpath=".//Staging_fact_listing_snapshot" />
           <xs:field xpath="snapshot_key" />
+        </xs:unique>
+        <xs:unique name="Staging_fact_reviews_Constraint1" msdata:ConstraintName="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Staging_fact_reviews" />
+          <xs:field xpath="review_id" />
         </xs:unique>
       </xs:element>
       <xs:annotation>
